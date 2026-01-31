@@ -1,0 +1,109 @@
+{
+    "provider": "DigitalOcean",
+    "currency": "USD",
+    "billing": {
+      "simple_droplets": "monthly (hourly capped)",
+      "gpu_droplets": "hourly"
+    },
+    "simple_droplets": [
+      {
+        "name": "Basic 1GB",
+        "vcpus": 1,
+        "ram_gb": 1,
+        "storage_gb": 25,
+        "price_monthly": 4
+      },
+      {
+        "name": "Basic 2GB",
+        "vcpus": 1,
+        "ram_gb": 2,
+        "storage_gb": 50,
+        "price_monthly": 12
+      },
+      {
+        "name": "Basic 4GB",
+        "vcpus": 2,
+        "ram_gb": 4,
+        "storage_gb": 80,
+        "price_monthly": 24
+      },
+      {
+        "name": "Basic 8GB",
+        "vcpus": 4,
+        "ram_gb": 8,
+        "storage_gb": 160,
+        "price_monthly": 48
+      },
+      {
+        "name": "General Purpose 8GB",
+        "vcpus": 2,
+        "ram_gb": 8,
+        "storage_gb": 100,
+        "price_monthly": 60
+      },
+      {
+        "name": "CPU Optimized 16GB",
+        "vcpus": 8,
+        "ram_gb": 16,
+        "storage_gb": 200,
+        "price_monthly": 80
+      }
+    ],
+    "gpu_droplets": [
+      {
+        "gpu": "NVIDIA RTX 4000 Ada",
+        "gpu_count": 1,
+        "gpu_memory_gb": 20,
+        "price_per_hour": 0.76
+      },
+      {
+        "gpu": "NVIDIA RTX 6000 Ada",
+        "gpu_count": 1,
+        "gpu_memory_gb": 48,
+        "price_per_hour": 1.57
+      },
+      {
+        "gpu": "NVIDIA L40S",
+        "gpu_count": 1,
+        "gpu_memory_gb": 48,
+        "price_per_hour": 1.57
+      },
+      {
+        "gpu": "AMD MI300X",
+        "gpu_count": 1,
+        "gpu_memory_gb": 192,
+        "price_per_hour": 1.99
+      },
+      {
+        "gpu": "AMD MI300X",
+        "gpu_count": 8,
+        "gpu_memory_gb": 1536,
+        "price_per_hour": 15.92
+      },
+      {
+        "gpu": "NVIDIA H100",
+        "gpu_count": 1,
+        "gpu_memory_gb": 80,
+        "price_per_hour": 3.39
+      },
+      {
+        "gpu": "NVIDIA H200",
+        "gpu_count": 1,
+        "gpu_memory_gb": 141,
+        "price_per_hour": 3.44
+      },
+      {
+        "gpu": "NVIDIA H100",
+        "gpu_count": 8,
+        "gpu_memory_gb": 640,
+        "price_per_hour": 23.92
+      },
+      {
+        "gpu": "NVIDIA H200",
+        "gpu_count": 8,
+        "gpu_memory_gb": 1128,
+        "price_per_hour": 27.52
+      }
+    ]
+  }
+  

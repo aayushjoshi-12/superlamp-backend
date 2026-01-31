@@ -1,0 +1,46 @@
+# DigitalOcean NLP Parser Configuration
+
+# Groq Model Configuration
+groq:
+  api_key: ""  # Set in .env as GROQ_API_KEY
+  model: "llama-3.1-8b-instant"  # Available: llama-3.1-8b-instant, llama-3.1-70b-versatile, mixtral-8x7b-32768
+  temperature: 0.1
+  max_tokens: 1000
+  timeout: 30
+
+# DigitalOcean Configuration
+digitalocean:
+  api_token: ""  # Set in .env as API_TOKEN
+  vpc_uuid: ""  # Optional - set in .env as VPC_UUID
+  default_region: "tor1"
+  default_size: "s-2vcpu-4gb"
+  default_image: "ubuntu-25-04-x64"
+
+# NLP Parser Configuration
+nlp_parser:
+  confidence_threshold: 0.7
+  enable_llm_extraction: true
+  enable_regex_fallback: true
+  max_retries: 3
+  retry_delay: 1.0
+
+# API Configuration
+api:
+  host: "0.0.0.0"
+  port: 8000
+  reload: true
+  log_level: "info"
+  cors_origins: ["*"]
+
+# Clerk Authentication Configuration
+clerk:
+  secret_key: ""  # Set in .env as CLERK_SECRET_KEY
+  publishable_key: ""  # Set in .env as CLERK_PUBLISHABLE_KEY
+  jwks_url: ""  # Set in .env as CLERK_JWKS_URL
+
+
+# Logging Configuration
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: "logs/nlp_parser.log"
